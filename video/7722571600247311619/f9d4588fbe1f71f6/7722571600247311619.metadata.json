@@ -1,0 +1,490 @@
+{
+  "id": "7722571600247311619",
+  "desc": "Real McCoy - Another Night #eurodance #anothernight #realmccoy #larp #musicreview ",
+  "createTime": "1798051325",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7722571600247311619",
+    "height": 1024,
+    "width": 576,
+    "duration": 12,
+    "ratio": "540p",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQSQgoLIzrPKFDriXFBTEsESYDnff1A5RBBVxk~tplv-tiktokx-origin.image?dr=9636&x-expires=1798290000&x-signature=NJ3ia7G3lHkaHaTfqT6yKKxk35w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "originCover": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUBQAK5L2Fx4zEBAQrEDnffiQN5ugVrXFkYTSR~tplv-tiktokx-origin.image?dr=9636&x-expires=1798290000&x-signature=SoD1YXYesmP8sw8GVpxDaU89QEM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "dynamicCover": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfCBGWhgAInmzCIPLVIflqV9gijABLWWwDvEe~tplv-tiktokx-origin.image?dr=9636&x-expires=1798290000&x-signature=46hxYPX2Bm8o7D1YIDtnXQ5Hyy8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+    "playAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ocC1IpIwyuAixigF8PIczlfraqBJCA8EpEg15s/?a=1988&bti=ODszNWYuMDE6&&bt=210&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=aTUzM2hoNTc7Nzg2OTtmM0BpanZwdG05cm40ZjMzbzczNUA0XmFgNGBgXi0xMTEyXjZjYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=8c70d125b51d45dac9ee90548370255d&tk=tt_chain_token&btag=e030b0000",
+    "downloadAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/o0UeIxmexYlyZltEfhAeVxA8wZBhaJLAefa3UB/?a=1988&bti=ODszNWYuMDE6&&bt=289&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=Z2hpNDs0ZzYzNzdnaTc0OkBpanZwdG05cm40ZjMzbzczNUBjLWMvNTE2XjExM19fL2FiYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=e4f5efa742c8bd276a6262f46953ca86&tk=tt_chain_token&btag=e030b0000",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": "",
+    "bitrate": 216010,
+    "encodedType": "normal",
+    "format": "mp4",
+    "videoQuality": "normal",
+    "encodeUserTag": "",
+    "codecType": "h264",
+    "definition": "540p",
+    "subtitleInfos": [],
+    "zoomCover": {
+      "240": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQSQgoLIzrPKFDriXFBTEsESYDnff1A5RBBVxk~tplv-photomode-zoomcover:240:240.jpeg?dr=9616&x-expires=1798290000&x-signature=55M%2BQHh1KJWPu5Q%2F6kIl9de5AdQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "480": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQSQgoLIzrPKFDriXFBTEsESYDnff1A5RBBVxk~tplv-photomode-zoomcover:480:480.jpeg?dr=9616&x-expires=1798290000&x-signature=lyWsHY4GblB8xOkXYa9a19xU5Vs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "720": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQSQgoLIzrPKFDriXFBTEsESYDnff1A5RBBVxk~tplv-photomode-zoomcover:720:720.jpeg?dr=9616&x-expires=1798290000&x-signature=UjV4VZU4yCYq3gQ6ngPwwPXODKU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1",
+      "960": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQSQgoLIzrPKFDriXFBTEsESYDnff1A5RBBVxk~tplv-photomode-zoomcover:960:960.jpeg?dr=9616&x-expires=1798290000&x-signature=IiF3eO%2Fiz0mMze27jnsKyQjYIU8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5&ftpl=1"
+    },
+    "volumeInfo": {
+      "Loudness": -16.5,
+      "Peak": 0.59566
+    },
+    "bitrateInfo": [
+      {
+        "Bitrate": 216010,
+        "QualityType": 20,
+        "BitrateFPS": 30,
+        "GearName": "normal_540_0",
+        "PlayAddr": {
+          "DataSize": "324015",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v24044gl0000dcm1akvog65jsqumisog",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ocC1IpIwyuAixigF8PIczlfraqBJCA8EpEg15s/?a=1988&bti=ODszNWYuMDE6&&bt=210&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=aTUzM2hoNTc7Nzg2OTtmM0BpanZwdG05cm40ZjMzbzczNUA0XmFgNGBgXi0xMTEyXjZjYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=8c70d125b51d45dac9ee90548370255d&tk=tt_chain_token&btag=e030b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ocC1IpIwyuAixigF8PIczlfraqBJCA8EpEg15s/?a=1988&bti=ODszNWYuMDE6&&bt=210&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=aTUzM2hoNTc7Nzg2OTtmM0BpanZwdG05cm40ZjMzbzczNUA0XmFgNGBgXi0xMTEyXjZjYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=8c70d125b51d45dac9ee90548370255d&tk=tt_chain_token&btag=e030b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=f09ca85643454408a4c2ce7ec0d0a27f&is_play_url=1&item_id=7722571600247311619&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQGZpc2h5cmV2aWV3ZXIvdmlkZW8vNzcyMjU3MTYwMDI0NzMxMTYxOSYyMDI2MTIyNDEzNDczNDMyNDlFQjcxRUFEMjU1MEU2M0I0JjE3OTgxMjAwNTUmMjFkYTI3MGNkZTA1&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjc0OGZkY2NkMDk3MWQ2ZjhmMjkyMmI2YWNlNzEzZjVl&tk=tt_chain_token&video_id=v24044gl0000dcm1akvog65jsqumisog"
+          ],
+          "UrlKey": "v24044gl0000dcm1akvog65jsqumisog_h264_540p_216010",
+          "FileHash": "d886ef3204473370845cc36249d2142d",
+          "FileCs": "c:0-11547-c8aa"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 96.328, \"v960\": 96.262, \"v864\": 99.053, \"v720\": 100}, \"ori\": {\"v1080\": 86.104, \"v960\": 88.663, \"v864\": 89.956, \"v720\": 93.508}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 88017}, {\\\"time\\\": 2, \\\"offset\\\": 111742}, {\\\"time\\\": 3, \\\"offset\\\": 131242}, {\\\"time\\\": 4, \\\"offset\\\": 156291}, {\\\"time\\\": 5, \\\"offset\\\": 179842}, {\\\"time\\\": 10, \\\"offset\\\": 307341}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 96.328, \\\"v960\\\": 96.262, \\\"v864\\\": 99.053, \\\"v720\\\": 100}, \\\"ori\\\": {\\\"v1080\\\": 86.104, \\\"v960\\\": 88.663, \\\"v864\\\": 89.956, \\\"v720\\\": 93.508}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32606,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\"}"
+      },
+      {
+        "Bitrate": 200060,
+        "QualityType": 2,
+        "BitrateFPS": 60,
+        "GearName": "adapt_lowest_1080_1",
+        "PlayAddr": {
+          "DataSize": "299015",
+          "Width": 1080,
+          "Height": 1920,
+          "Uri": "v24044gl0000dcm1akvog65jsqumisog",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ogBzkFDRREFfIIATpYEQXVBALJSghnIrLrfi55/?a=1988&bti=ODszNWYuMDE6&&bt=195&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=ZzRkOjczZWhoaTc1MzczZEBpanZwdG05cm40ZjMzbzczNUAuMV9hMy4vXy8xNGA2MDYvYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=03ee442f36856cb97200acb64a230f13&tk=tt_chain_token&btag=e030b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ogBzkFDRREFfIIATpYEQXVBALJSghnIrLrfi55/?a=1988&bti=ODszNWYuMDE6&&bt=195&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=ZzRkOjczZWhoaTc1MzczZEBpanZwdG05cm40ZjMzbzczNUAuMV9hMy4vXy8xNGA2MDYvYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=03ee442f36856cb97200acb64a230f13&tk=tt_chain_token&btag=e030b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=2a903490c2744f2ebe2b1064d7ba411d&is_play_url=1&item_id=7722571600247311619&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQGZpc2h5cmV2aWV3ZXIvdmlkZW8vNzcyMjU3MTYwMDI0NzMxMTYxOSYyMDI2MTIyNDEzNDczNDMyNDlFQjcxRUFEMjU1MEU2M0I0JjE3OTgxMjAwNTUmMjFkYTI3MGNkZTA1&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmY0MzVmNmE4MzczZDNhY2RlNDI2NWZjMzg1ZGUyMjA1&tk=tt_chain_token&video_id=v24044gl0000dcm1akvog65jsqumisog"
+          ],
+          "UrlKey": "v24044gl0000dcm1akvog65jsqumisog_bytevc1_1080p_200060",
+          "FileHash": "fb29832af1bfaa7bfd086ef4a137ed61",
+          "FileCs": "c:0-14864-817b"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 99.604, \"v960\": 100.0, \"v864\": 99.925, \"v720\": 99.887}, \"ori\": {\"v1080\": 96.343, \"v960\": 96.822, \"v864\": 96.902, \"v720\": 97.216}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 79683}, {\\\"time\\\": 2, \\\"offset\\\": 99445}, {\\\"time\\\": 3, \\\"offset\\\": 117123}, {\\\"time\\\": 4, \\\"offset\\\": 137865}, {\\\"time\\\": 5, \\\"offset\\\": 162343}, {\\\"time\\\": 10, \\\"offset\\\": 277092}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 99.604, \\\"v960\\\": 100.0, \\\"v864\\\": 99.925, \\\"v720\\\": 99.887}, \\\"ori\\\": {\\\"v1080\\\": 96.343, \\\"v960\\\": 96.822, \\\"v864\\\": 96.902, \\\"v720\\\": 97.216}}}\",\"ufq\":\"{\\\"enh\\\":92.069,\\\"playback\\\":{\\\"ori\\\":91.337,\\\"srv1\\\":94.598},\\\"src\\\":92.069,\\\"trans\\\":91.337,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"e91245375450b02a8794eaf362ea32ee\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 106.348, \\\"sr20\\\": 111.614}}\",\"audio_bit_rate\":64951,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\",\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwCWAACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwCWAACgAhyAHgWWIJElySUQTPCEREREREYR8xPOX+/+v82fy/+v8yh+S/3/1/mz+X/1/jOEAg5qAgICCAAAAwAI\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"128\"}"
+      },
+      {
+        "Bitrate": 131216,
+        "QualityType": 14,
+        "BitrateFPS": 30,
+        "GearName": "adapt_lower_720_1",
+        "PlayAddr": {
+          "DataSize": "196825",
+          "Width": 720,
+          "Height": 1280,
+          "Uri": "v24044gl0000dcm1akvog65jsqumisog",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/osBrNizDqEFlpiXCcybfk10ywpAxAIw5s1IgAC/?a=1988&bti=ODszNWYuMDE6&&bt=128&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=NTRnaDU3aGY5aGVnNDszOkBpanZwdG05cm40ZjMzbzczNUAxLTQzMC00XjAxYV5hLTMtYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=a7cb0f5f8d9c95492c2a4f3423d71e2b&tk=tt_chain_token&btag=e030b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/osBrNizDqEFlpiXCcybfk10ywpAxAIw5s1IgAC/?a=1988&bti=ODszNWYuMDE6&&bt=128&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=NTRnaDU3aGY5aGVnNDszOkBpanZwdG05cm40ZjMzbzczNUAxLTQzMC00XjAxYV5hLTMtYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=a7cb0f5f8d9c95492c2a4f3423d71e2b&tk=tt_chain_token&btag=e030b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=076008d1addb4e36ac7e04326e7d0142&is_play_url=1&item_id=7722571600247311619&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQGZpc2h5cmV2aWV3ZXIvdmlkZW8vNzcyMjU3MTYwMDI0NzMxMTYxOSYyMDI2MTIyNDEzNDczNDMyNDlFQjcxRUFEMjU1MEU2M0I0JjE3OTgxMjAwNTUmMjFkYTI3MGNkZTA1&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjNjZmJhZGNkZGIzYjRkMGNkOGMxODBhMzcxYWJlZGNh&tk=tt_chain_token&video_id=v24044gl0000dcm1akvog65jsqumisog"
+          ],
+          "UrlKey": "v24044gl0000dcm1akvog65jsqumisog_bytevc1_720p_131216",
+          "FileHash": "d4e4cb773d3b7dfa1d5d59c94e242cc6",
+          "FileCs": "c:0-11720-1dc8"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 99.307, \"v960\": 99.597, \"v864\": 99.785, \"v720\": 99.894}, \"ori\": {\"v1080\": 90.1, \"v960\": 92.985, \"v864\": 94.217, \"v720\": 96.752}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 51190}, {\\\"time\\\": 2, \\\"offset\\\": 63386}, {\\\"time\\\": 3, \\\"offset\\\": 75183}, {\\\"time\\\": 4, \\\"offset\\\": 87200}, {\\\"time\\\": 5, \\\"offset\\\": 98752}, {\\\"time\\\": 10, \\\"offset\\\": 178142}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 99.307, \\\"v960\\\": 99.597, \\\"v864\\\": 99.785, \\\"v720\\\": 99.894}, \\\"ori\\\": {\\\"v1080\\\": 90.1, \\\"v960\\\": 92.985, \\\"v864\\\": 94.217, \\\"v720\\\": 96.752}}}\",\"ufq\":\"{\\\"enh\\\":92.069,\\\"playback\\\":{\\\"ori\\\":86.169,\\\"srv1\\\":95.376},\\\"src\\\":92.069,\\\"trans\\\":86.169,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"cebe96cc7e15fab783061bbf7caef166\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 100.099, \\\"sr20\\\": 106.605}}\",\"audio_bit_rate\":64951,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\",\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwC6AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwC6AACgBaIAUBZYgkSXJIkQTPCEREREREYR8xPOX+/+v82fy/+v8yh+S/3/1/mz+X/1/jOEAg5qAgICCAAAAwAIAAADAPBA\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"128\"}"
+      }
+    ],
+    "size": "324015",
+    "VQScore": "74.14",
+    "claInfo": {
+      "hasOriginalAudio": true,
+      "enableAutoCaption": true,
+      "captionInfos": [],
+      "noCaptionReason": 3
+    },
+    "videoID": "v24044gl0000dcm1akvog65jsqumisog",
+    "PlayAddrStruct": {
+      "DataSize": "324015",
+      "Width": 576,
+      "Height": 1024,
+      "Uri": "v24044gl0000dcm1akvog65jsqumisog",
+      "UrlList": [
+        "https://v16-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ocC1IpIwyuAixigF8PIczlfraqBJCA8EpEg15s/?a=1988&bti=ODszNWYuMDE6&&bt=210&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=aTUzM2hoNTc7Nzg2OTtmM0BpanZwdG05cm40ZjMzbzczNUA0XmFgNGBgXi0xMTEyXjZjYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=8c70d125b51d45dac9ee90548370255d&tk=tt_chain_token&btag=e030b0000",
+        "https://v19-webapp-prime.us.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/ocC1IpIwyuAixigF8PIczlfraqBJCA8EpEg15s/?a=1988&bti=ODszNWYuMDE6&&bt=210&ft=aEeq8qT0mIoPD12X59OS3wU4XjAbMeF~O5&mime_type=video_mp4&rc=aTUzM2hoNTc7Nzg2OTtmM0BpanZwdG05cm40ZjMzbzczNUA0XmFgNGBgXi0xMTEyXjZjYSNsZnJwMmRzXmphLS1kMTFzcw%3D%3D&expire=1798292867&l=202612241347343249EB71EAD2550E63B4&ply_type=2&policy=2&signature=8c70d125b51d45dac9ee90548370255d&tk=tt_chain_token&btag=e030b0000",
+        "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=f09ca85643454408a4c2ce7ec0d0a27f&is_play_url=1&item_id=7722571600247311619&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQGZpc2h5cmV2aWV3ZXIvdmlkZW8vNzcyMjU3MTYwMDI0NzMxMTYxOSYyMDI2MTIyNDEzNDczNDMyNDlFQjcxRUFEMjU1MEU2M0I0JjE3OTgxMjAwNTUmMjFkYTI3MGNkZTA1&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjc0OGZkY2NkMDk3MWQ2ZjhmMjkyMmI2YWNlNzEzZjVl&tk=tt_chain_token&video_id=v24044gl0000dcm1akvog65jsqumisog"
+      ],
+      "UrlKey": "v24044gl0000dcm1akvog65jsqumisog_h264_540p_216010",
+      "FileHash": "d886ef3204473370845cc36249d2142d",
+      "FileCs": "c:0-11547-c8aa"
+    }
+  },
+  "author": {
+    "id": "7559709557631583254",
+    "shortId": "",
+    "uniqueId": "fishyreviewer",
+    "nickname": "Fishy Reviewer",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/281e8b1e86722a873716cee03f298663~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=45b0feda&x-expires=1798290000&x-signature=G98Csy5MTJdPwGzLTKrXzAEWgpg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/281e8b1e86722a873716cee03f298663~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ccfc78d8&x-expires=1798290000&x-signature=CpKZndOe6oMM9TtOfWkLtFtHVsM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/281e8b1e86722a873716cee03f298663~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=aa48a342&x-expires=1798290000&x-signature=WFCdLjSxSS2OyogDVkMHqgd7mUo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "I review and I'm fishy",
+    "createTime": 1760132120,
+    "verified": false,
+    "secUid": "MS4wLjABAAAA6uZEb9Bst6Hc7o0XN6XI1BETAivdf24-jwYGBuJTLiPnS3TpMhBYIlcfFmW_GPwt",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "6701922042477807617",
+    "title": "Another Night",
+    "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/e840485feafe4087946258ae2b0a5862",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/aa1d3f94c373434f8ee6927f4e9e985d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/aa1d3f94c373434f8ee6927f4e9e985d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/aa1d3f94c373434f8ee6927f4e9e985d~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "authorName": "Real McCoy",
+    "original": false,
+    "private": false,
+    "duration": 60,
+    "album": "Another Night",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 60,
+      "preciseShootDuration": 60,
+      "preciseAuditionDuration": 60,
+      "preciseVideoDuration": 60
+    },
+    "isCopyrighted": true,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "402631081",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTgzMTIzMjMsImlhdCI6MTc5ODA1MzEyMywiaXNzIjoiTUo3OTdEOFU2RiJ9.TKKf75bt8w2uiQX2ZKykMWXdfMhxcfH0kxAMUKOOw7mNb_dkoZ8XF0M5laBnRnjkbNlgfk-pVca_yXkt7SCAsQ"
+            }
+          },
+          "MetaSongId": "6701921965873039361"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "0gggjVyUJd90tYzAnmBjFV",
+          "MetaSongId": "6701921965873039361"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 60
+  },
+  "challenges": [
+    {
+      "id": "438530",
+      "title": "eurodance",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "166282",
+      "title": "anothernight",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "75287",
+      "title": "realmccoy",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "343708",
+      "title": "larp",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "66995634",
+      "title": "musicreview",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 31900,
+    "shareCount": 1266,
+    "commentCount": 268,
+    "playCount": 179100,
+    "collectCount": "6191"
+  },
+  "statsV2": {
+    "diggCount": "31900",
+    "shareCount": "1266",
+    "commentCount": "268",
+    "playCount": "179100",
+    "collectCount": "6191",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 27,
+      "end": 37,
+      "hashtagId": "438530",
+      "hashtagName": "eurodance",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 38,
+      "end": 51,
+      "hashtagId": "166282",
+      "hashtagName": "anothernight",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 52,
+      "end": 62,
+      "hashtagId": "75287",
+      "hashtagName": "realmccoy",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 63,
+      "end": 68,
+      "hashtagId": "343708",
+      "hashtagName": "larp",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 69,
+      "end": 81,
+      "hashtagId": "66995634",
+      "hashtagName": "musicreview",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "penaltyContext": {
+    "status": 102,
+    "video_status": 10,
+    "tns_status": "102",
+    "reviewed": "0",
+    "ec_global_verdict": 1,
+    "arb_content_safety_status": 102,
+    "conclu_lifecycle_status": 1100,
+    "conclu_lifecycle_reason": 1101,
+    "conclu_calculated_time": "1798120055416",
+    "display_penalty_type": "0",
+    "display_ui_type": "0",
+    "display_policy": 0,
+    "conclu_refine_reason": "1101",
+    "aweme_type": 0,
+    "is_visitor_owner": false
+  },
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 11800,
+    "followingCount": 1,
+    "heart": 1500000,
+    "heartCount": 1500000,
+    "videoCount": 154,
+    "diggCount": 129,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "duetEnabled": true,
+  "stitchEnabled": true,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "diversificationLabels": [
+    "Music",
+    "Entertainment Culture",
+    "Entertainment"
+  ],
+  "locationCreated": "NL",
+  "suggestedWords": [
+    "another night by real mccoy",
+    "another night dance",
+    "dance",
+    "Nightcore Music",
+    "i larp larp i larp to you"
+  ],
+  "contents": [
+    {
+      "desc": "Real McCoy - Another Night #eurodance #anothernight #realmccoy #larp #musicreview ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 27,
+          "end": 37,
+          "hashtagId": "438530",
+          "hashtagName": "eurodance",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 38,
+          "end": 51,
+          "hashtagId": "166282",
+          "hashtagName": "anothernight",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 52,
+          "end": 62,
+          "hashtagId": "75287",
+          "hashtagName": "realmccoy",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 63,
+          "end": 68,
+          "hashtagId": "343708",
+          "hashtagName": "larp",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 69,
+          "end": 81,
+          "hashtagId": "66995634",
+          "hashtagName": "musicreview",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "playlistId": "7714089141680081686",
+  "diversificationId": 10046,
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 101,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "11800",
+    "followingCount": "1",
+    "heart": "1500000",
+    "heartCount": "1500000",
+    "videoCount": "154",
+    "diggCount": "129",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "fishyreviewer",
+  "date": "2026-12-23T18:42:05",
+  "post_type": "video"
+}
