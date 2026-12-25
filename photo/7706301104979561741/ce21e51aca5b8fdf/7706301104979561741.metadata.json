@@ -1,0 +1,297 @@
+{
+  "id": "7706301104979561741",
+  "desc": "#kennekajenkins #zacktv ",
+  "createTime": "1794263073",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7706301104979561741",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=LXtTWd2Px1T97kWbaG8HSL1hU8I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=LXtTWd2Px1T97kWbaG8HSL1hU8I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7109347595261723694",
+    "shortId": "",
+    "uniqueId": "go.coconuts1",
+    "nickname": "Coco",
+    "avatarLarger": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/a3f4668662f9f491dd43282aa367747e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=39258771&x-expires=1798412400&x-signature=m7qr74wA3AHKievCCHN76RBHqVg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/a3f4668662f9f491dd43282aa367747e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=49a0ee5d&x-expires=1798412400&x-signature=%2BrzD1m5eVHsfZ3PMwwhy8lCf%2F%2F4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/a3f4668662f9f491dd43282aa367747e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=0e3076d1&x-expires=1798412400&x-signature=XoAIwwbu%2BhcO8ywYRsVbm%2Fg%2BFnQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "",
+    "createTime": 1655274026,
+    "verified": false,
+    "secUid": "MS4wLjABAAAA34H6lrIQ00vRKJpeq4XE99A4Iw1Zfg_yVsJnacVUrlu7ORtKZQGf5WqDfXAnYH-Y",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 3,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "6997838557607888898",
+    "title": "Creepy and simple horror background music(1070744)",
+    "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8ozfgGFWGM6UxIxnDQir8e7kDgCdAbMDbaRrf",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "authorName": "howlingindicator",
+    "original": false,
+    "private": false,
+    "duration": 106,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 106.25,
+      "preciseShootDuration": 106.25,
+      "preciseAuditionDuration": 106.25,
+      "preciseVideoDuration": 6000
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "1647807027",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTgzMzk1MTgsImlhdCI6MTc5ODA4MDMxOCwiaXNzIjoiTUo3OTdEOFU2RiJ9.PZnw7TI3HwnAEWeejIQ1u9Mdus2UdcfdEoyGg7F8iRPpS4s5SILi2WKllRupO46Oz7xEHX0L-06besMdjnBibg"
+            }
+          },
+          "MetaSongId": "6997838557498836993"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "20XxC4WwlZJiaQ0LSXqNTm",
+          "MetaSongId": "6997838557498836993"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 106
+  },
+  "challenges": [
+    {
+      "id": "77936934",
+      "title": "kennekajenkins",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "1670368834633730",
+      "title": "zacktv",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 368900,
+    "shareCount": 4773,
+    "commentCount": 862,
+    "playCount": 2700000,
+    "collectCount": "35922"
+  },
+  "statsV2": {
+    "diggCount": "368900",
+    "shareCount": "4773",
+    "commentCount": "862",
+    "playCount": "2700000",
+    "collectCount": "35922",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 0,
+      "end": 15,
+      "hashtagId": "77936934",
+      "hashtagName": "kennekajenkins",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 16,
+      "end": 23,
+      "hashtagId": "1670368834633730",
+      "hashtagName": "zacktv",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 10500,
+    "followingCount": 5439,
+    "heart": 370500,
+    "heartCount": 370500,
+    "videoCount": 7,
+    "diggCount": 1417,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=LXtTWd2Px1T97kWbaG8HSL1hU8I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=01yFhdW4oZ%2Btv5mXfEDMV9eVU28%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 1114,
+        "imageHeight": 852
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=LXtTWd2Px1T97kWbaG8HSL1hU8I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=01yFhdW4oZ%2Btv5mXfEDMV9eVU28%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1114,
+      "imageHeight": 852
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=LXtTWd2Px1T97kWbaG8HSL1hU8I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/7ac4e4f437af4242bc71dbd82ecb63e8~tplv-photomode-image.jpeg?dr=9616&x-expires=1798412400&x-signature=01yFhdW4oZ%2Btv5mXfEDMV9eVU28%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1114,
+      "imageHeight": 852
+    },
+    "title": ""
+  },
+  "locationCreated": "US",
+  "suggestedWords": [
+    "zacktv",
+    "kenneka jenkins",
+    "kenneka jennings zack tv",
+    "jenkins",
+    "mike the security guard",
+    "Security Guard",
+    "jenkins resilience",
+    "zack and tara",
+    "Rip Zacktv",
+    "security guard kelly rowland"
+  ],
+  "contents": [
+    {
+      "desc": "#kennekajenkins #zacktv ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 0,
+          "end": 15,
+          "hashtagId": "77936934",
+          "hashtagName": "kennekajenkins",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 16,
+          "end": 23,
+          "hashtagId": "1670368834633730",
+          "hashtagName": "zacktv",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "un",
+  "textTranslatable": false,
+  "titleLanguage": "un",
+  "titleTranslatable": false,
+  "authorStatsV2": {
+    "followerCount": "10500",
+    "followingCount": "5439",
+    "heart": "370500",
+    "heartCount": "370500",
+    "videoCount": "7",
+    "diggCount": "1417",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "go.coconuts1",
+  "date": "2026-11-09T22:24:33",
+  "post_type": "image"
+}
