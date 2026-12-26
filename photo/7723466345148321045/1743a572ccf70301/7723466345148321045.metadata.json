@@ -1,0 +1,328 @@
+{
+  "id": "7723466345148321045",
+  "desc": "mỗi ngày một meme #fyp #viral #meme ",
+  "createTime": "1798259651",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7723466345148321045",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=Kc74yK7vpFKyERDyR%2FpKkiaGG%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=Kc74yK7vpFKyERDyR%2FpKkiaGG%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7692338096814294022",
+    "shortId": "",
+    "uniqueId": "mhavn545",
+    "nickname": "Anh",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bb381e67ee33829d0fe2a4ba5ab853ba~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=cf332fb2&x-expires=1798448400&x-signature=aydI4PzM7VyxkPRYYa4SltlN9s8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bb381e67ee33829d0fe2a4ba5ab853ba~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7682a6dc&x-expires=1798448400&x-signature=Krlif4Q73eSDdRdIAvQvWjVfIA4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bb381e67ee33829d0fe2a4ba5ab853ba~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=840da259&x-expires=1798448400&x-signature=CEDefq6ZNx1oV2jv3QruMzJLQ4w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "",
+    "createTime": 1792389622,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAWZZbpBeZs9SWkBB51Jlif9QrvJJTLYGBH2U3dIAM-QH8OvxOcIYV4rf6s9GDw-P8",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7677724667025475601",
+    "title": "FUNK MANDALA - SUPER SLOWED",
+    "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0qDmRV3dwzeQleaWYFS7QYMMAYgGeCC448Gj0",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oozd4dAIQfMKOA4WoIFeEqRxhAjGm1AAIfjo8e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oozd4dAIQfMKOA4WoIFeEqRxhAjGm1AAIfjo8e~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oozd4dAIQfMKOA4WoIFeEqRxhAjGm1AAIfjo8e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "authorName": "dj Samir & Zericxxn & Nulteex",
+    "original": false,
+    "private": false,
+    "duration": 60,
+    "album": "FUNK MANDALA",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 60,
+      "preciseShootDuration": 60,
+      "preciseAuditionDuration": 60,
+      "preciseVideoDuration": 60
+    },
+    "isCopyrighted": true,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "6804025298",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTgzMTQ1NzYsImlhdCI6MTc5ODA1NTM3NiwiaXNzIjoiTUo3OTdEOFU2RiJ9.3LizDoTHMMkYgtRbxWIiA6Qu4JFtvne45_ui4XJREGLlXAo3G7zin8w5j1c2mW8ou1PHzZB0txMtGkDpNgQxeA"
+            }
+          },
+          "MetaSongId": "7677715878318262289"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "7hqW0Du6Ch7Hi5M7L6CvHy",
+          "MetaSongId": "7677715878318262289"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 60
+  },
+  "challenges": [
+    {
+      "id": "229207",
+      "title": "fyp",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "20884",
+      "title": "viral",
+      "desc": "¡descubre las canciones en tendencia! 🔥➡️ https://bit.ly/TendenciasTikTok_LATAM",
+      "profileLarger": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/4321dd2ed3acc737461c4254f0c55add.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=XyGJTitUiX7Ko5Svk%2BlAziEGvC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "profileMedium": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/4321dd2ed3acc737461c4254f0c55add.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=XyGJTitUiX7Ko5Svk%2BlAziEGvC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "profileThumb": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/4321dd2ed3acc737461c4254f0c55add.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=XyGJTitUiX7Ko5Svk%2BlAziEGvC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverLarger": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/8e4d8102460a60717c89acc2d6367a16.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=jvYsSx5FITBF6FjmBnj2wS8vLf8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/8e4d8102460a60717c89acc2d6367a16.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=jvYsSx5FITBF6FjmBnj2wS8vLf8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/8e4d8102460a60717c89acc2d6367a16.png~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=jvYsSx5FITBF6FjmBnj2wS8vLf8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5"
+    },
+    {
+      "id": "23864",
+      "title": "meme",
+      "desc": "",
+      "profileLarger": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/da25ac88cb7da7b9804fbe1feb2c217d.jpeg~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=UZs72wfk%2BNVoUSp0zWREQEiMrZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "profileMedium": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/da25ac88cb7da7b9804fbe1feb2c217d.jpeg~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=UZs72wfk%2BNVoUSp0zWREQEiMrZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "profileThumb": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/da25ac88cb7da7b9804fbe1feb2c217d.jpeg~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=UZs72wfk%2BNVoUSp0zWREQEiMrZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverLarger": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/c9361f827e1dcb19d2e54e58654c9f55.jpeg~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=DADXd6Mk12zDVNWo6A5A%2Bvb7gUY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverMedium": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/c9361f827e1dcb19d2e54e58654c9f55.jpeg~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=DADXd6Mk12zDVNWo6A5A%2Bvb7gUY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5",
+      "coverThumb": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/c9361f827e1dcb19d2e54e58654c9f55.jpeg~tplv-tiktokx-origin.image?dr=9627&x-expires=1798297200&x-signature=DADXd6Mk12zDVNWo6A5A%2Bvb7gUY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5"
+    }
+  ],
+  "stats": {
+    "diggCount": 3588,
+    "shareCount": 103,
+    "commentCount": 48,
+    "playCount": 33900,
+    "collectCount": "859"
+  },
+  "statsV2": {
+    "diggCount": "3588",
+    "shareCount": "103",
+    "commentCount": "48",
+    "playCount": "33900",
+    "collectCount": "859",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 18,
+      "end": 22,
+      "hashtagId": "229207",
+      "hashtagName": "fyp",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 23,
+      "end": 29,
+      "hashtagId": "20884",
+      "hashtagName": "viral",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 30,
+      "end": 35,
+      "hashtagId": "23864",
+      "hashtagName": "meme",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 7124,
+    "followingCount": 39,
+    "heart": 672700,
+    "heartCount": 672700,
+    "videoCount": 212,
+    "diggCount": 169,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=Kc74yK7vpFKyERDyR%2FpKkiaGG%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=wjdbTuTWsK9fydguN3gapt6WLaU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1440
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/0036662fb3cc424782f1de5a7394e83b~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=6dVizG5hW009AaiL4pOJrdmvqbE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/0036662fb3cc424782f1de5a7394e83b~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=4DBIpLtUVlz%2FeWkJl0VPocSpCjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1472
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=Kc74yK7vpFKyERDyR%2FpKkiaGG%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=wjdbTuTWsK9fydguN3gapt6WLaU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 1440
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=Kc74yK7vpFKyERDyR%2FpKkiaGG%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/93b02a6b31d94e43a2e60e7e1e81ad68~tplv-photomode-image.jpeg?dr=9616&x-expires=1798448400&x-signature=wjdbTuTWsK9fydguN3gapt6WLaU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 1440
+    },
+    "title": ""
+  },
+  "locationCreated": "VN",
+  "suggestedWords": [],
+  "contents": [
+    {
+      "desc": "mỗi ngày một meme #fyp #viral #meme ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 18,
+          "end": 22,
+          "hashtagId": "229207",
+          "hashtagName": "fyp",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 23,
+          "end": 29,
+          "hashtagId": "20884",
+          "hashtagName": "viral",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 30,
+          "end": 35,
+          "hashtagId": "23864",
+          "hashtagName": "meme",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "vi",
+  "textTranslatable": true,
+  "titleLanguage": "un",
+  "titleTranslatable": false,
+  "authorStatsV2": {
+    "followerCount": "7124",
+    "followingCount": "39",
+    "heart": "672700",
+    "heartCount": "672700",
+    "videoCount": "212",
+    "diggCount": "169",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "mhavn545",
+  "date": "2026-12-26T04:34:11",
+  "post_type": "image"
+}
